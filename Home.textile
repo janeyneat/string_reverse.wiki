@@ -2,18 +2,26 @@ method for string reverse
 
 1. simple way in python切片法
 # code = utf-8
+
 string = "abcde"
+
 print string[::-1]
 
 2. method in Python递归
 # code = utf-8
 
 str = "abcde"
+
 def func(str):
+
   if len(str) < 1:
+
     return str
+
   return func(str[1:]) + str(0)
+
 result = func(str)
+
 print result
 
 3. join方法
